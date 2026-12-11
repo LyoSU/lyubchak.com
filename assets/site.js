@@ -203,12 +203,29 @@ function closeSheet() {
 }
 $$('[data-sheet]').forEach(c => c.addEventListener('click', e => { sheet.dataset.input = e.detail ? 'pointer' : 'keyboard'; openSheet(c); }));   // detail 0 = Enter/Space
 addEventListener('keydown', () => { if (isOpen) sheet.dataset.input = 'keyboard'; });
-/* how I work: tasks travel out to each agent and results come back — once on screen, again on hover */
+/* how I work: tasks travel out (violet) and results come back (emerald) — on view, hover, click, and gentle idle pulse */
 { const w = $('.work');
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const run = () => { w.classList.remove('run'); void w.offsetWidth; w.classList.add('run'); };
-    new IntersectionObserver(([e], o) => { if (e.isIntersecting) { o.disconnect(); run(); } }, { threshold: .6 }).observe(w);
-    let last = 0; w.addEventListener('pointerenter', () => { if (Date.now() - last > 2600) { last = Date.now(); run(); } });
+    let last = 0, vis = false;
+    const run = () => { last = Date.now(); w.classList.remove('run'); void w.offsetWidth; w.classList.add('run'); };
+    new IntersectionObserver(([e]) => { vis = e.isIntersecting; if (vis && !last) run(); }, { threshold: .55 }).observe(w);
+    w.addEventListener('pointerenter', () => { if (Date.now() - last > 2400) run(); });
+    w.addEventListener('click', () => { if (Date.now() - last > 800) run(); });
+    setInterval(() => { if (vis && !document.hidden && Date.now() - last > 6500) run(); }, 2500);
+  } }
+
+/* stack: interactive tool label on icon hover + tap-to-tidy on touch */
+{ const st = $('.stack'), lab = st && $('.lab', st);
+  const NAMES = { typescript:'TypeScript', python:'Python', claude:'Claude', docker:'Docker', react:'React', azure:'Azure', nodedotjs:'Node.js', postgresql:'PostgreSQL', vertexai:'Vertex AI', telegram:'Telegram', go:'Go', openai:'OpenAI', redis:'Redis', kotlin:'Kotlin', nextdotjs:'Next.js', googlegemini:'Gemini', mongodb:'MongoDB', linux:'Linux', nestjs:'NestJS', cloudflare:'Cloudflare', tailwindcss:'Tailwind CSS', githubactions:'GitHub Actions', android:'Android', sentry:'Sentry' };
+  if (st && lab) {
+    $$('.chaos i', st).forEach(el => {
+      const m = (el.getAttribute('style') || '').match(/\/tech\/([^.]+)\.svg/);
+      const name = m && (NAMES[m[1]] || m[1]);
+      if (!name) return;
+      el.addEventListener('pointerenter', () => { lab.textContent = `${T[lang].st_lab} · ${name}`; });
+      el.addEventListener('pointerleave', () => { lab.textContent = T[lang].st_lab; });
+    });
+    st.addEventListener('click', e => { if (e.pointerType !== 'mouse') st.classList.toggle('tidy'); });
   } }
 
 /* compact title once the hero has scrolled away (iOS large-title behaviour) */

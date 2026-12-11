@@ -11,7 +11,7 @@ const QUOTES = [['/images/quotes/uk-1.webp', 253, 39], ['/images/quotes/uk-2.web
 const HEAD = [
   ['<html lang="en">', '<html lang="uk">'],
   ['<title>Yuri Lyubchak — AI Platform Architect</title>', '<title>Юрій Любчак — AI Platform Architect</title>'],
-  [/<meta name="description" content="[^"]*">/, '<meta name="description" content="Юрій Любчак (Yuri Lyubchak) — AI Platform Architect. Будує AI-системи для продакшну й розвиває Telegram-продукти, якими користуються мільйони: fStik (800K користувачів на місяць), QuotLy (80K груп), Capka (agent harness з відкритим кодом).">'],
+  [/<meta name="description" content="[^"]*">/, '<meta name="description" content="Юрій Любчак (Yuri Lyubchak) — AI Platform Architect у MODUS X (група ДТЕК). Будує AI-системи для продакшну й розвиває Telegram-продукти на мільйони користувачів: Capka, Живі новини, fStik (800K MAU), QuotLy (80K груп), Hortay.">'],
   ['<link rel="canonical" href="https://lyubchak.com/">', '<link rel="canonical" href="https://lyubchak.com/uk/">'],
   ['<meta property="og:title" content="Yuri Lyubchak — AI Platform Architect">', '<meta property="og:title" content="Юрій Любчак — AI Platform Architect">'],
   ['<meta name="twitter:title" content="Yuri Lyubchak — AI Platform Architect">', '<meta name="twitter:title" content="Юрій Любчак — AI Platform Architect">'],
@@ -23,7 +23,40 @@ const HEAD = [
   ['"@id": "https://lyubchak.com/#webpage"', '"@id": "https://lyubchak.com/uk/#webpage"'],
   ['"url": "https://lyubchak.com/",\n        "name": "Yuri Lyubchak — AI Platform Architect",\n        "description": "Official personal site of Yuri Lyubchak, AI Platform Architect, creator of fStik, QuotLy and Capka.",\n        "inLanguage": "en",',
    '"url": "https://lyubchak.com/uk/",\n        "name": "Юрій Любчак — AI Platform Architect",\n        "description": "Особистий сайт Юрія Любчака, AI Platform Architect, автора fStik, QuotLy і Capka.",\n        "inLanguage": "uk",'],
-  [/\s*<script type="application\/ld\+json">\s*\{\s*"@context": "https:\/\/schema.org",\s*"@type": "FAQPage"[\s\S]*?<\/script>/, ''],   // English Q&A; the Ukrainian page keeps Person and ProfilePage
+  [/\s*<script type="application\/ld\+json">\s*\{\s*"@context": "https:\/\/schema.org",\s*"@type": "FAQPage"[\s\S]*?<\/script>/, `
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "uk",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Хто такий Юрій Любчак?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Юрій Любчак (Yuri Lyubchak, Yurii Liubchak) — AI Platform Architect у MODUS X (група ДТЕК) з вересня 2026 року. Раніше працював у KNESS Group (2020–2026): пройшов шлях від розробника ботів і бекенду до AI lead. Автор Capka (agent harness з відкритим кодом), Живих новин (агрегатор українських новин із власною ONNX-моделлю), fStik (800K користувачів на місяць), QuotLy (80K+ груп) та Hortay. Переможець Telegram Mini App Contest 2023."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Над чим працює Юрій Любчак?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "У MODUS X (група ДТЕК) проєктує архітектуру корпоративної AI-платформи: model gateway, векторний пошук, LLM, RAG, агенти, інтеграція в системи компанії та LLMOps. Паралельно розвиває Capka (https://capka.app), Живі новини (https://news.yuri.ly) і Telegram-продукти, якими користуються мільйони людей."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Як зв’язатися з Юрієм Любчаком?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Найшвидше — у Telegram @LyDev (https://t.me/LyDev). Для офіційних і ділових запитів — email hi@lyubchak.com. Також веде блог @LyBlog, є на GitHub (@LyoSU) та LinkedIn (/in/lyubchak)."
+                }
+            }
+        ]
+    }
+    </script>`],
   ['aria-label="Language"', 'aria-label="Мова"'],
   ['aria-label="Toggle theme"', 'aria-label="Змінити тему"'],
   ['<button aria-pressed="true" data-lang="en">EN</button><button aria-pressed="false" data-lang="uk">', '<button aria-pressed="false" data-lang="en">EN</button><button aria-pressed="true" data-lang="uk">'],

@@ -88,19 +88,24 @@ button.card{width:100%;height:100%}
 .s{font-size:14px;color:var(--ink2);line-height:1.42}
 .ico{width:44px;height:44px;border-radius:11px;display:block;flex:none}
 .big{font-size:44px;font-weight:700;letter-spacing:-.05em;line-height:1}
-/* stack: a chaos of tools that tidies itself on hover */
+/* stack: a chaos of tools that tidies itself on hover (or tap) with an interactive lens */
 .card.stack{flex-direction:row;align-items:stretch}
 .stack .txt{flex:0 0 44%;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-width:0}
 .stack .chaos{flex:1;position:relative;container-type:size;margin:-8px -8px -8px 0}
 .stack .chaos i{position:absolute;left:0;top:0;width:24px;height:24px;margin:-12px 0 0 -12px;background-color:currentColor;color:var(--ink);
   -webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;opacity:var(--o);
   transform:translate(calc(var(--x) * 1cqw),calc(var(--y) * 1cqh)) rotate(var(--r)) scale(var(--s));
-  transition:none}
-.settled .stack .chaos i{transition:transform .8s var(--spring,ease) var(--d),opacity .4s ease}  /* only once layout is final, or icons fly in from the corner on load */
-.stack:hover .chaos i{transform:translate(calc(var(--gx) * 1cqw),calc(var(--gy) * 1cqh));opacity:.8}
+  transition:none;cursor:pointer}
+.settled .stack .chaos i{transition:transform .8s var(--spring,ease) var(--d),opacity .35s ease,color .2s ease}  /* only once layout is final, or icons fly in from the corner on load */
+.settled .stack:not(:hover):not(.tidy) .chaos i:nth-child(3n){animation:drift 5.5s ease-in-out infinite}
+.settled .stack:not(:hover):not(.tidy) .chaos i:nth-child(3n+1){animation:drift 6.5s ease-in-out -2s infinite}
+@keyframes drift{0%,100%{translate:0 0}50%{translate:0 -3px}}
+.stack:hover .chaos i,.stack.tidy .chaos i{transform:translate(calc(var(--gx) * 1cqw),calc(var(--gy) * 1cqh));opacity:.78;translate:0 0}
+.stack .chaos:has(i:hover) i:not(:hover){opacity:.28}
+.stack:hover .chaos i:hover,.stack.tidy .chaos i:hover{transform:translate(calc(var(--gx) * 1cqw),calc(var(--gy) * 1cqh)) scale(1.38);opacity:1;color:var(--accent);z-index:2;transition-delay:0ms}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media (max-width:520px){.card.stack{flex-direction:column}.stack .txt{flex:none}.stack .chaos{flex:none;height:112px;margin:0 -6px -6px}}
-@media (prefers-reduced-motion:reduce){.settled .stack .chaos i{transition:none}}
+@media (prefers-reduced-motion:reduce){.settled .stack .chaos i{transition:none;animation:none!important}}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{background:var(--chip);border-radius:99px;padding:5px 11px;font-size:12.5px;font-weight:500;color:var(--ink)}
 .btns{display:flex;flex-wrap:wrap;gap:6px}
@@ -202,26 +207,38 @@ button.card{width:100%;height:100%}
 
 
 /* work: neutral tile, text carries it */
-/* how I work: me at the hub, agents around; tasks go out, results come back */
+/* how I work: me at the hub, agents around; violet task goes out, emerald result comes back */
 .work{flex-direction:row;align-items:stretch}
 .work .txt{flex:0 0 44%;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-width:0}
 .work .hub{flex:1;position:relative;container-type:size}
 .work .hub svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.work .hub line{stroke:var(--line);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.work .hub path{fill:none;stroke:var(--line);stroke-width:1.5;vector-effect:non-scaling-stroke;transition:stroke .35s ease}
+.work.run .hub path{stroke:color-mix(in srgb,var(--accent) 26%,var(--line));stroke-dasharray:4 4;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
 .work .node,.work .dot{position:absolute;left:0;top:0;transform:translate(calc(var(--x) * 1cqw - 50%),calc(var(--y) * 1cqh - 50%))}
-.work .node{width:38px;height:38px;border-radius:12px;background:var(--chip);display:grid;place-items:center;overflow:hidden;box-shadow:0 0 0 4px var(--card)}
+.work .node{width:38px;height:38px;border-radius:12px;background:var(--chip);display:grid;place-items:center;overflow:hidden;box-shadow:0 0 0 4px var(--card);transition:transform .35s var(--spring-b,ease),box-shadow .3s ease}
+.work .node.agent{cursor:pointer}
+.work .node.agent:hover{transform:translate(calc(var(--x) * 1cqw - 50%),calc(var(--y) * 1cqh - 50%)) scale(1.1);box-shadow:0 0 0 4px var(--card),0 0 0 7px color-mix(in srgb,var(--accent) 28%,transparent)}
 .work .node i{width:19px;height:19px;background-color:var(--ink);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
 .work .node img{width:100%;height:100%;object-fit:cover}
 .work .node.agent img{width:24px;height:24px}
 .work .node.me{width:48px;height:48px;border-radius:50%}
-.work .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);opacity:0}
-.work.run .dot{animation:trip .75s cubic-bezier(.45,0,.25,1) var(--d) 2 alternate both}
-.work.run .agent{animation:ping .5s var(--spring-b,ease) calc(var(--d) + .7s) both}
-.work.run .node.me{animation:ping .5s var(--spring-b,ease) 1.9s both}
-@keyframes trip{0%{opacity:0;transform:translate(calc(50cqw - 50%),calc(50cqh - 50%))}20%{opacity:1}100%{opacity:1;transform:translate(calc(var(--x) * 1cqw - 50%),calc(var(--y) * 1cqh - 50%))}}
-@keyframes ping{50%{box-shadow:0 0 0 4px var(--card),0 0 0 7px color-mix(in srgb,var(--ink) 18%,transparent)}}
+.work .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);opacity:0;pointer-events:none}
+.work.run .dot{animation:trip 1.5s cubic-bezier(.45,0,.25,1) var(--d) both}
+.work.run .agent{animation:ping .55s var(--spring-b,ease) calc(var(--d) + .68s) both}
+.work.run .node.me{animation:ping-ok .65s var(--spring-b,ease) 1.95s both}
+@keyframes trip{
+  0%{opacity:0;background:var(--accent);box-shadow:0 0 10px var(--accent);transform:translate(calc(50cqw - 50%),calc(50cqh - 50%)) scale(.7)}
+  12%{opacity:1;transform:translate(calc(50cqw - 50% + (var(--x) - 50) * .25cqw),calc(50cqh - 50% + (var(--y) - 50) * .25cqh)) scale(1)}
+  48%{opacity:1;background:var(--accent);box-shadow:0 0 10px var(--accent);transform:translate(calc(var(--x) * 1cqw - 50%),calc(var(--y) * 1cqh - 50%)) scale(1)}
+  54%{opacity:1;background:#30d158;box-shadow:0 0 10px #30d158;transform:translate(calc(var(--x) * 1cqw - 50%),calc(var(--y) * 1cqh - 50%)) scale(1.15)}
+  90%{opacity:1;background:#30d158;box-shadow:0 0 10px #30d158}
+  100%{opacity:0;background:#30d158;box-shadow:0 0 10px #30d158;transform:translate(calc(50cqw - 50%),calc(50cqh - 50%)) scale(.7)}
+}
+@keyframes ping{50%{transform:translate(calc(var(--x) * 1cqw - 50%),calc(var(--y) * 1cqh - 50%)) scale(1.09);box-shadow:0 0 0 4px var(--card),0 0 0 7px color-mix(in srgb,var(--accent) 32%,transparent)}}
+@keyframes ping-ok{50%{box-shadow:0 0 0 4px var(--card),0 0 0 8px rgba(48,209,88,.38)}}
 @media (max-width:520px){.work{flex-direction:column}.work .txt{flex:none}.work .hub{flex:none;height:128px}}
-@media (prefers-reduced-motion:reduce){.work .dot,.work .node{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.work .dot,.work .node,.work .hub path{animation:none!important}}
 
 /* bots */
 .card.mini{justify-content:center}
