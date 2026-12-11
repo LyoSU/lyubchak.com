@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 test.beforeEach(async ({ page }) => { await page.route('**/api/stickers', r => r.fulfill({ json: { stickers: [] } })); });
-const T = { en: 'I orchestrate AI agents', uk: 'Оркеструю AI-агентів' };
+const T = { en: 'AI-assisted engineering', uk: 'AI-розробка під моїм контролем' };
 
 for (const [w, lang] of [[1280, 'en'], [1280, 'uk'], [800, 'uk'], [375, 'uk'], [375, 'en']]) {
   test(`how-I-work hub: me in the centre, four agents around, all inside the card @${w} ${lang}`, async ({ page }) => {
