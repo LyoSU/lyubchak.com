@@ -62,7 +62,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* ---------- groups ---------- */
 .grp+.grp{margin-top:44px}
-.grp-lab{font-size:12px;font-weight:600;color:var(--ink3);letter-spacing:.04em;text-transform:uppercase;margin:0 0 12px 6px}
 @media (max-width:520px){.grp+.grp{margin-top:32px}}
 
 /* ---------- card ---------- */
