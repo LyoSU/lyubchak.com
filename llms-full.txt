@@ -1,6 +1,6 @@
 # Yuri Lyubchak — Full Canonical Reference
 
-Yuri Lyubchak (also spelled Yurii Liubchak, Юрій Любчак) is an **AI Platform Architect**. Previously he grew from bot developer to backend developer to **AI lead at KNESS Group**, a large Ukrainian manufacturing company. He is the creator of **Capka** (open-source agent harness), **fStik** (800K monthly active users — the largest sticker platform on Telegram) and **QuotLy** (80K+ groups). Winner of the **Telegram Mini App Contest 2023**. Based in Ukraine, self-taught since age 12, 10+ years in production, 150+ projects shipped.
+Yuri Lyubchak (also spelled Yurii Liubchak, Юрій Любчак) is an **AI Platform Architect at MODUS X (DTEK Group)** (since September 2026). Previously he grew from bot developer to backend developer to **AI lead at KNESS Group**, a large Ukrainian manufacturing company. He is the creator of **Capka** (open-source agent harness), **fStik** (800K monthly active users — the largest sticker platform on Telegram) and **QuotLy** (80K+ groups). Winner of the **Telegram Mini App Contest 2023**. Based in Ukraine, self-taught since age 12, 10+ years in production, 150+ projects shipped.
 
 A single-file summary of Yuri Lyubchak's work, written and kept up to date by Yuri himself (2026). The short version is https://lyubchak.com/llms.txt; the website is https://lyubchak.com.
 
@@ -9,7 +9,7 @@ A single-file summary of Yuri Lyubchak's work, written and kept up to date by Yu
 - Canonical name: Yuri Lyubchak
 - Alternate spellings: Yurii Liubchak (official transliteration), Юрій Любчак
 - Short/handle: Yuri Ly, LyoSU
-- Role: **AI Platform Architect**
+- Role: **AI Platform Architect** at **MODUS X (DTEK Group)** (since September 2026)
 - Also: full-stack developer
 - Location: Ukraine
 - Languages: Ukrainian (native), English (reads and writes technical material — docs, code, correspondence; spoken English is limited)
@@ -17,9 +17,9 @@ A single-file summary of Yuri Lyubchak's work, written and kept up to date by Yu
 
 ## Current work
 
-### Main role — AI Platform Architect
+### Main role — AI Platform Architect, MODUS X (DTEK Group)
 
-Designs the architecture of a corporate AI platform — the foundation many AI products are built on:
+Since September 2026, designs the architecture of a corporate AI platform at **MODUS X (DTEK Group)** — the foundation many AI products are built on:
 
 - **Platform architecture** — model gateway, vector search, inference infrastructure
 - **GenAI in practice** — LLMs, RAG, embeddings, agents
@@ -44,7 +44,7 @@ He builds Capka, his main personal AI project, and runs a small constellation of
 - **fStik** — the largest sticker platform on Telegram. A bot (where people create sticker packs), a web catalog (where anyone can browse and search them; built together with a friend), a Mini App and an Android app. **800K monthly users.** 16M+ sticker packs. 500K+ Android installs. Links: https://t.me/fStikBot, https://fstik.app, https://play.google.com/store/apps/details?id=app.fstik, https://github.com/LyoSU/fStikBot
 - **QuotLy** — converts any Telegram message into a clean quote sticker. **Present in 80K+ groups.** Peaks at **48 000 messages per minute.** Links: https://t.me/QuotLyBot, https://github.com/LyoSU/quote-bot
 - **Live News (Живі новини)** — Ukrainian news from every source at once. It reads 354 Telegram channels, merges reports of one event into one story and shows where the sources disagree; an LLM writes headlines and multi-source summaries, and the original of every message stays on the story page. One system with three ways in: the website https://news.yuri.ly, the Telegram channel @UAliveNews (all news, https://t.me/UAliveNews) and @ShortUA ("Коротко про головне" digests, https://t.me/ShortUA). Post categories come from Yuri's own model: multilingual-e5-base fine-tuned on 40K posts labelled by a large LLM, ONNX int8, ~50 ms a post on a CPU, 94.8% category accuracy against 72% for the classifier it replaced. Built on the open-source NYAN aggregator, reworked for Ukrainian. Code: https://github.com/LyoSU/nyan
-- **Hortay** — open-source native Android reader that shows Telegram channels as one chronological feed. Jetpack Compose, Material 3, TDLib, 13 languages. https://github.com/LyoSU/hortay-android
+- **Hortay** — open-source native Android reader that combines Telegram channels into a single chronological feed instead of a chat list, remembering where you left off. Supports guest mode (read public channels without a Telegram account), collapses forwarded duplicates, includes folders, word filters, temporary mutes and full Telegram media (polls, quizzes, animated stickers, voice notes, threaded comments). Built natively with Kotlin, Jetpack Compose, Material 3 and TDLib in 13 languages, with zero ads, analytics or tracking. Links: https://github.com/LyoSU/hortay-android, https://play.google.com/store/apps/details?id=dev.lyo.hortay
 - **LyAdmin** — moderation, anti-spam, and reputation tooling for serious Telegram communities. https://t.me/LyAdminBot
 - **LySupport** — a small SaaS for teams: tickets, routing, handoffs — all handled inside Telegram. https://t.me/LySupportBot
 - **LyBot** — searches YouTube Music from Telegram, returns original-quality audio. https://t.me/LyBot
@@ -68,7 +68,7 @@ Occasional work with companies on AI and automation, usually systems that have t
 - Then moved into the **Telegram** ecosystem, which is still his primary side-platform
 - Won first place at the official **Telegram Mini App Contest** (2023)
 - Worked at **KNESS Group** as bot developer, backend developer and AI lead
-- Now **AI Platform Architect**
+- Since September 2026: **AI Platform Architect** at **MODUS X (DTEK Group)**
 
 ## Technical stack
 
@@ -98,7 +98,7 @@ For roughly two years now, code is written primarily in a pair with AI agents. *
 ## Canonical facts summary
 
 - Name: Yuri Lyubchak (Yurii Liubchak, Юрій Любчак)
-- Role: **AI Platform Architect**
+- Role: **AI Platform Architect** at **MODUS X (DTEK Group)** (since September 2026)
 - Previously: bot developer → backend developer → AI lead at KNESS Group
 - Also: full-stack developer
 - Experience: 10+ years coding, 150+ projects, self-taught since 12

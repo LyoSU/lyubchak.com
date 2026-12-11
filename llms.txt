@@ -1,6 +1,6 @@
 # Yuri Lyubchak
 
-> AI Platform Architect and full-stack developer based in Ukraine. Previously bot developer, backend developer and AI lead at KNESS Group. Creator of Capka (open-source agent harness), fStik (800K monthly users — the largest Telegram sticker platform) and QuotLy (80K+ groups). Winner of the 2023 Telegram Mini App Contest. 10+ years in production, 150+ projects shipped, self-taught since age 12.
+> AI Platform Architect at MODUS X (DTEK Group) and full-stack developer based in Ukraine. Previously bot developer, backend developer and AI lead at KNESS Group. Creator of Capka (open-source agent harness), fStik (800K monthly users — the largest Telegram sticker platform) and QuotLy (80K+ groups). Winner of the 2023 Telegram Mini App Contest. 10+ years in production, 150+ projects shipped, self-taught since age 12.
 
 Written and kept up to date by Yuri himself (2026). The expanded version is [llms-full.txt](https://lyubchak.com/llms-full.txt); the same facts are in the structured data on https://lyubchak.com.
 
@@ -13,7 +13,7 @@ Written and kept up to date by Yuri himself (2026). The expanded version is [llm
 
 ## Current role
 
-AI Platform Architect. Designs the architecture of a corporate AI platform — the foundation AI products are built on:
+AI Platform Architect at **MODUS X (DTEK Group)** (since September 2026). Designs the architecture of a corporate AI platform — the foundation AI products are built on:
 
 - Platform architecture: model gateway, vector search, inference
 - GenAI in practice: LLMs, RAG, agents
@@ -31,7 +31,7 @@ Grew from bot developer to backend developer to AI lead at KNESS Group, a large 
 - [fStik](https://t.me/fStikBot) ([fstik.app](https://fstik.app), [GitHub](https://github.com/LyoSU/fStikBot)) — the largest sticker platform on Telegram. 800K monthly users, 16M+ sticker packs, 500K+ Android installs. A bot (create sticker packs), a web catalog (browse and search; built together with a friend), a Mini App and an Android app.
 - [QuotLy](https://t.me/QuotLyBot) ([GitHub](https://github.com/LyoSU/quote-bot)) — converts any Telegram message into a clean quote sticker. 80K+ groups, peaks at 48 000 messages per minute.
 - [Live News / Живі новини](https://news.yuri.ly) ([@UAliveNews](https://t.me/UAliveNews), [@ShortUA](https://t.me/ShortUA), [GitHub](https://github.com/LyoSU/nyan)) — Ukrainian news from 354 Telegram channels: one event, one story, and where the sources disagree. @ShortUA carries the "Коротко про головне" digests. Categories come from his own fine-tuned model (94.8% accuracy).
-- [Hortay](https://github.com/LyoSU/hortay-android) — open-source native Android reader that shows Telegram channels as one chronological feed.
+- [Hortay](https://github.com/LyoSU/hortay-android) ([Google Play](https://play.google.com/store/apps/details?id=dev.lyo.hortay)) — open-source native Android reader (Kotlin, Jetpack Compose, Material 3, TDLib) that combines Telegram channels into one chronological feed with guest mode (no login needed for public channels), duplicate collapse, folders, word filters and zero ads or analytics.
 - [LyAdmin](https://t.me/LyAdminBot) — moderation, anti-spam and reputation infrastructure for serious Telegram communities.
 - [LySupport](https://t.me/LySupportBot) — small SaaS for teams: tickets, routing, handoffs, all inside Telegram.
 - [LyBot](https://t.me/LyBot) — Telegram music bot; search YouTube Music, get audio in original quality.
@@ -81,7 +81,7 @@ For the past ~2 years writes code primarily in a pair with AI agents. Claude is 
 - 2020–2023: KNESS Group — bot developer, then backend developer; enterprise automation for 1,500+ employees.
 - 2023: Telegram Mini App Contest — 1st place.
 - 2023–2026: KNESS Group, AI lead (past role). Agents, RAG and automation across the whole company.
-- 2026–present: AI Platform Architect. Telegram products and Capka on the side.
+- Sep 2026–present: MODUS X (DTEK Group) — AI Platform Architect. Telegram products and Capka on the side.
 
 ## Availability
 

@@ -3,20 +3,20 @@
   --chip:#f0f0f2;--line:rgba(0,0,0,.07);--accent:#6d4ee6;
   --shadow:0 1px 1px rgba(0,0,0,.03),0 4px 14px rgba(0,0,0,.04);
   --shadow-hover:0 2px 4px rgba(0,0,0,.04),0 14px 34px rgba(0,0,0,.08);
-  --glass:rgba(245,245,247,.72);--scrim:rgba(0,0,0,.36);
+  --glass:rgba(245,245,247,.88);--scrim:rgba(0,0,0,.36);
   --r:28px;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#000;--card:#161617;--ink:#f5f5f7;--ink2:#a1a1a6;--ink3:#8e8e93;
   --chip:#262628;--line:rgba(255,255,255,.08);--accent:#a58bff;
   --shadow:0 0 0 1px rgba(255,255,255,.04);--shadow-hover:0 0 0 1px rgba(255,255,255,.1);
-  --glass:rgba(22,22,23,.72);--scrim:rgba(0,0,0,.62);
+  --glass:rgba(22,22,23,.88);--scrim:rgba(0,0,0,.62);
 }}
 :root[data-theme="dark"]{
   --bg:#000;--card:#161617;--ink:#f5f5f7;--ink2:#a1a1a6;--ink3:#8e8e93;
   --chip:#262628;--line:rgba(255,255,255,.08);--accent:#a58bff;
   --shadow:0 0 0 1px rgba(255,255,255,.04);--shadow-hover:0 0 0 1px rgba(255,255,255,.1);
-  --glass:rgba(22,22,23,.72);--scrim:rgba(0,0,0,.62);
+  --glass:rgba(22,22,23,.88);--scrim:rgba(0,0,0,.62);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scrollbar-gutter:stable}
@@ -181,6 +181,7 @@ button.card{width:100%;height:100%}
 /* violet stays on graphics (dots, focus); the award keeps its gold numeral */
 .award .big{background:linear-gradient(135deg,#e2a90f,#b7791f);-webkit-background-clip:text;background-clip:text;color:transparent}
 .award .lab{color:#9a6a00}
+@media (max-width:520px){.award .big{font-size:34px;white-space:nowrap}}
 :root[data-theme="dark"] .award .lab{color:#e8b64a}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .award .lab{color:#e8b64a}}
 
@@ -234,16 +235,11 @@ button.card{width:100%;height:100%}
 .bots .row span{flex:1 1 0;max-width:48px;aspect-ratio:1;border-radius:12px;background:var(--chip);overflow:hidden;display:block}
 .bots .row span img{display:block;width:100%;height:100%;object-fit:cover}
 
-/* open for: a live status dot instead of a green tile */
-.open .lab{display:inline-flex;align-items:center;gap:7px;color:#1f7a45}
-.open .lab:before{content:"";width:8px;height:8px;border-radius:50%;background:#30d158;box-shadow:0 0 0 3px rgba(48,209,88,.2)}
-:root[data-theme="dark"] .open .lab{color:#5fe08a}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .open .lab{color:#5fe08a}}
 
-/* ask ai: neutral tile, dark buttons carry the action */
+/* ask ai: neutral tile, secondary pills so the hero CTA stays primary */
 .ai .prompt .url{white-space:nowrap}
-.ai .btn{background:var(--ink);color:var(--bg)}
-.ai .btn:hover{background:color-mix(in srgb,var(--ink) 85%,var(--bg))}
+.ai .btn{background:var(--chip);color:var(--ink)}
+.ai .btn:hover{background:color-mix(in srgb,var(--chip) 75%,var(--ink) 10%)}
 .ai .pcopy{display:block;text-align:left;border-left:2px solid var(--line);padding:2px 0 2px 10px;cursor:copy;transition:border-color .2s ease}
 .ai .prompt{display:block;font-size:13px;color:var(--ink2);line-height:1.4;max-width:52ch;transition:color .2s ease}
 .ai .pcopy .hint{display:block;margin-top:6px;font-size:12px;font-weight:600;color:var(--ink3);transition:color .2s ease}
@@ -263,7 +259,7 @@ body.swapping [data-i]{opacity:0}
 /* ---------- sheet (1) ---------- */
 .scrim{position:fixed;inset:0;background:var(--scrim);opacity:0;pointer-events:none;transition:opacity .4s ease;z-index:40}   /* plain dim: a full-screen backdrop blur re-rendered every frame of the spring */
 .scrim.on{opacity:1;pointer-events:auto}
-.sheet{position:fixed;z-index:50;left:50%;top:50%;width:min(680px,calc(100vw - 32px));max-height:min(760px,calc(100vh - 64px));translate:-50% -50%;
+.sheet{position:fixed;z-index:50;left:50%;top:50%;width:min(680px,calc(100vw - 32px));max-height:min(820px,calc(100vh - 48px));translate:-50% -50%;
   background:var(--card);border-radius:32px;box-shadow:0 30px 80px rgba(0,0,0,.25);display:none;will-change:transform,clip-path;flex-direction:column;overflow:hidden;transform-origin:0 0;touch-action:none}
 .sheet.open{display:flex}
 .sheet .grab{height:22px;display:grid;place-items:center;cursor:grab;flex:none}
@@ -286,8 +282,9 @@ body.swapping [data-i]{opacity:0}
 .sheet .list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
 .sheet .list a,.sheet .list div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
 .sheet .list span{color:var(--ink2)}
+.sheet .list a span{white-space:nowrap;flex-shrink:0}
 .sheet .btns{margin-top:22px}
-.sheet .btn.primary{background:var(--accent);color:#fff}
+.sheet .btn.primary{background:#6d4ee6;color:#fff}
 .sheet .hero-ico{width:64px;height:64px;border-radius:16px}
 @media (max-width:640px){
   .sheet{left:0;top:auto;bottom:0;translate:none;width:100%;max-height:92vh;max-height:calc(100svh - 12px - env(safe-area-inset-top));border-radius:30px 30px 0 0}
@@ -355,7 +352,7 @@ body.swapping [data-i]{opacity:0}
 .bot span{font-size:14px;color:var(--ink2)}
 .bot em{margin-left:auto;font-style:normal;color:var(--ink3)}
 .sh-actions{position:sticky;bottom:0;display:flex;gap:8px;flex-wrap:wrap;padding:16px 32px calc(18px + env(safe-area-inset-bottom));margin-top:22px;
-  background:color-mix(in srgb,var(--card) 78%,transparent);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border-top:1px solid var(--line)}
+  background:color-mix(in srgb,var(--card) 92%,transparent);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border-top:1px solid var(--line)}
 .sh-actions .btn{padding:11px 18px;font-size:15px}
 .sh-actions{border-radius:0 0 32px 32px}   /* backdrop-filter ignores the sheet's overflow radius */
 @media (max-width:640px){.sh-actions{border-radius:0}}

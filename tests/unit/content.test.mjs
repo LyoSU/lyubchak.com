@@ -28,7 +28,7 @@ test('JSON-LD Person', () => {
   assert.equal(p.name, 'Yuri Lyubchak');
   assert.equal(p.jobTitle, 'AI Platform Architect');
   assert.ok(p.alternateName.includes('Yurii Liubchak') && p.alternateName.includes('Юрій Любчак'));
-  assert.equal(p.worksFor, undefined);
+  assert.equal(p.worksFor?.name, 'MODUS X (DTEK Group)');
   assert.ok(!html.includes('fonts.googleapis.com'));
 });
 import { createHash } from 'node:crypto';

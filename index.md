@@ -1,6 +1,6 @@
 # Yuri Lyubchak
 
-> **AI Platform Architect.** I build production AI systems and run Telegram products used by millions of people. Creator of **fStik** (800K monthly users, the largest Telegram sticker platform), **QuotLy** (80K+ groups) and **Capka** (an open-source agent harness). Winner of the **Telegram Mini App Contest 2023**. Also spelled Yurii Liubchak, Юрій Любчак. Based in Ukraine.
+> **AI Platform Architect at MODUS X (DTEK Group).** I build production AI systems and run Telegram products used by millions of people. Creator of **fStik** (800K monthly users, the largest Telegram sticker platform), **QuotLy** (80K+ groups) and **Capka** (an open-source agent harness). Winner of the **Telegram Mini App Contest 2023**. Also spelled Yurii Liubchak, Юрій Любчак. Based in Ukraine.
 
 Written and kept up to date by Yuri himself (2026). The longer version is https://lyubchak.com/llms-full.txt.
 
@@ -16,7 +16,7 @@ Written and kept up to date by Yuri himself (2026). The longer version is https:
 
 ## Now
 
-**AI Platform Architect.** I design the architecture of a corporate AI platform: model gateway, vector search and inference; LLMs, RAG and agents; integration with existing company systems; LLMOps (monitoring, cost, quality, security); and taking AI from pilot to production.
+**AI Platform Architect · MODUS X (DTEK Group)** (since September 2026). I design the architecture of a corporate AI platform: model gateway, vector search and inference; LLMs, RAG and agents; integration with existing company systems; LLMOps (monitoring, cost, quality, security); and taking AI from pilot to production.
 
 **Previously — KNESS Group:** bot developer → backend developer → AI lead. As AI lead I took internal AI systems from prototype to production: document analysis, internal search, employee workflows and department agents for HR, Legal and Accounting.
 
@@ -60,7 +60,7 @@ Reads 354 Telegram channels, merges reports of one event into one story and show
 
 ### Hortay — Telegram channel reader
 
-Open-source native Android app that reads Telegram channels as one chronological feed instead of a chat list. Jetpack Compose, Material 3, TDLib, 13 languages.
+Open-source native Android app that combines Telegram channels into one chronological feed instead of a chat list and remembers where you left off. Works without a Telegram account (guest mode for public channels), collapses forwarded duplicates, supports folders, word filters, temporary mutes and full Telegram media (polls, quizzes, animated stickers, voice notes, comments). Built in Kotlin, Jetpack Compose, Material 3 and TDLib in 13 languages — zero ads, analytics or tracking.
 
 - https://github.com/LyoSU/hortay-android
 - https://play.google.com/store/apps/details?id=dev.lyo.hortay
@@ -95,7 +95,7 @@ Started at twelve, editing uCoz sites with too much time on hand. Then came PHP,
 
 Most of my public products grew out of Telegram. fStik and QuotLy together reached millions of users, and in 2023 I took **first place** in Telegram's Mini App Contest.
 
-At KNESS I went from bots and backend to AI lead. Now I'm an **AI Platform Architect** and build Capka, my own agent harness.
+At KNESS I went from bots and backend to AI lead. Since September 2026 I'm an **AI Platform Architect** at **MODUS X (DTEK Group)** and build Capka, my own agent harness.
 
 ## How I work
 
@@ -122,4 +122,4 @@ Ask ChatGPT, Claude or Perplexity: "Who is Yuri Lyubchak? Read https://lyubchak.
 - Open-source stars: 1.1K+
 - Mini App Contest: #1 (2023)
 - Based: Ukraine
-- Role: **AI Platform Architect**
+- Role: **AI Platform Architect** · MODUS X (DTEK Group)
