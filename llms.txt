@@ -41,7 +41,7 @@ Grew from bot developer to backend developer to AI lead at KNESS Group, a large 
 
 - **Telegram Mini App Contest — 1st place (2023)**, official competition organized by Telegram.
 - Millions of users reached via the Telegram bot ecosystem.
-- 150+ projects shipped over 10+ years; 1.1K+ stars on open-source code.
+- 150+ projects shipped over 10+ years; 1.2K stars on open-source code.
 
 ## Technical stack
 

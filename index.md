@@ -119,7 +119,7 @@ Ask ChatGPT, Claude or Perplexity: "Who is Yuri Lyubchak? Read https://lyubchak.
 
 - Users reached: millions
 - Projects shipped: 150+
-- Open-source stars: 1.1K+
+- Open-source stars: 1.2K
 - Mini App Contest: #1 (2023)
 - Based: Ukraine
 - Role: **AI Platform Architect** · MODUS X (DTEK Group)

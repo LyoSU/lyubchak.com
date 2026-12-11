@@ -58,7 +58,7 @@ Occasional work with companies on AI and automation, usually systems that have t
 
 - **Telegram Mini App Contest 2023 — 1st Place.** Official competition run by Telegram.
 - Millions of users reached through the Telegram bot ecosystem.
-- 150+ projects shipped over 10+ years; 1.1K+ stars on open-source code.
+- 150+ projects shipped over 10+ years; 1.2K stars on open-source code.
 
 ## Bio / trajectory
 
