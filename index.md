@@ -22,8 +22,6 @@ Written and kept up to date by Yuri himself (2026). The longer version is https:
 
 **Independent work:** I run fStik, QuotLy, Hortay and other Telegram products on my own infrastructure, and build Capka, my own agent harness.
 
-**Open for:** AI and automation work with companies, usually systems that run on real data and existing infrastructure.
-
 ## Selected work
 
 ### Capka — agent harness, written from scratch

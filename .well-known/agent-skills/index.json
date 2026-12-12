@@ -15,14 +15,14 @@
       "type": "resource",
       "description": "Expanded single-file reference with full bio, projects, stack and contact inlined. Pre-chunked for direct LLM ingestion.",
       "url": "https://lyubchak.com/llms-full.txt",
-      "sha256": "87f54cef05c3ed9784ec9fc79cdb3c90b2c93dd65394132ec9efffe3cb2658bf"
+      "sha256": "2f1bf0612904ba4931cf150c9efa017f79acb85870df75fdd0f63419e936b899"
     },
     {
       "name": "markdown-page",
       "type": "resource",
       "description": "Markdown rendering of the homepage — same content as lyubchak.com stripped of HTML chrome.",
       "url": "https://lyubchak.com/index.md",
-      "sha256": "7486619d013c20c8645e1f8828e1cef57c3c8efe80a39a93b72aac44fb6ac135"
+      "sha256": "1370fa5e9d3b93bdd8fe9d4686274aed14e41b2d3e0088f204ca7b9d87966c36"
     }
   ]
 }

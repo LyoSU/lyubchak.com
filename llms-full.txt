@@ -50,10 +50,6 @@ He builds Capka, his main personal AI project, and runs a small constellation of
 - **LyBot** — searches YouTube Music from Telegram, returns original-quality audio. https://t.me/LyBot
 - **LyOSBot** — a multiplayer hacker simulator game. Attack, defend, upgrade. https://t.me/LyOSBot
 
-### Available for
-
-Occasional work with companies on AI and automation, usually systems that have to run against real data and existing infrastructure.
-
 ## Achievements
 
 - **Telegram Mini App Contest 2023 — 1st Place.** Official competition run by Telegram.

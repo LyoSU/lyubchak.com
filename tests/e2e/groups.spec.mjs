@@ -13,10 +13,10 @@ test('cards are arranged in four untitled groups: intro, built, experience, cont
     cards: [...g.querySelectorAll(':scope > .bento .card')].map(c => c.dataset.sheet || c.id || [...c.classList].find(k => !['card', 'tap', 'w2', 'h2', 'm-w2'].includes(k))),
   })));
   expect(groups).toEqual([
-    { cards: ['me', 'kness', 'ai'] },
-    { cards: ['quotly', 'capka', 'fstik', 'news', 'hortay', 'bots'] },
+    { cards: ['me', 'kness'] },
+    { cards: ['capka', 'news', 'fstik', 'quotly', 'hortay', 'bots'] },
     { cards: ['award', 'work', 'path', 'github', 'stack'] },
-    { cards: ['talk', 'open'] },
+    { cards: ['talk', 'ai'] },
   ]);
 });
 

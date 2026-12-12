@@ -34,7 +34,7 @@ test('language: switch, persist, quotes and AI links follow', async ({ page }) =
   await page.goto('/');
   await page.click('[data-lang="uk"]');
   await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
-  await expect(page.locator('[data-i="role"]')).toContainText('Будую');
+  await expect(page.locator('[data-i="role"]')).toContainText('Проєктую');
   await expect(page.locator('img[data-q="1"]')).toHaveAttribute('src', '/images/quotes/uk-1.webp');
   const href = await page.locator('#ai-chatgpt').getAttribute('href');
   expect(href.startsWith('https://chatgpt.com/?q=')).toBe(true);
