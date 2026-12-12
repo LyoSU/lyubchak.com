@@ -11,7 +11,7 @@ for (const [w, lang] of [[1280, 'en'], [1280, 'uk'], [800, 'uk'], [375, 'uk'], [
     await expect(card.locator('.t')).toHaveText(T[lang]);
     await expect(card.locator('.hub .node.me')).toHaveCount(1);
     await expect(card.locator('.hub .node.agent')).toHaveCount(4);
-    await expect(card.locator('.hub svg line')).toHaveCount(4);
+    await expect(card.locator('.hub svg path')).toHaveCount(4);
     const m = await card.evaluate(c => {
       const cr = c.getBoundingClientRect(), tr = c.querySelector('.txt').getBoundingClientRect();
       const nodes = [c.querySelector('.hub .node.me'), ...c.querySelectorAll('.hub .node.agent')].map(n => n.getBoundingClientRect());
@@ -41,7 +41,8 @@ test('how-I-work hub: tasks go out and results come back once the card is on scr
   const dots = card.locator('.hub .dot');
   await expect(dots).toHaveCount(4);
   expect(await dots.evaluateAll(d => d.map(x => getComputedStyle(x).animationName))).toEqual(['trip', 'trip', 'trip', 'trip']);
-  expect(await dots.first().evaluate(d => getComputedStyle(d).animationDirection)).toBe('alternate');   // there and back
+  // there and back within one run: the keyframes end at the centre again
+  expect(await dots.first().evaluate(d => getComputedStyle(d).animationIterationCount)).toBe('1');
 });
 
 test('how-I-work hub: reduced motion keeps it static', async ({ page }) => {
@@ -55,7 +56,7 @@ test('how-I-work hub: reduced motion keeps it static', async ({ page }) => {
 test('how-I-work hub: sub copy says who decides', async ({ page }) => {
   await page.goto('/');
   await page.locator('[data-lang="uk"]').first().click();
-  await expect(page.locator('.card.work .s')).toHaveText('Ставлю задачі, збираю результати й вирішую, що йде в прод.');
+  await expect(page.locator('.card.work .s')).toHaveText('Задаю архітектуру, оркеструю агентів, перевіряю код і відповідаю за реліз.');
   await page.locator('[data-lang="en"]').first().click();
-  await expect(page.locator('.card.work .s')).toHaveText('I set the tasks, bring the results together and decide what ships.');
+  await expect(page.locator('.card.work .s')).toHaveText('I set the architecture, orchestrate agents, review every diff and own what ships.');
 });

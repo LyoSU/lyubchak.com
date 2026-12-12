@@ -58,7 +58,7 @@ Reads 354 Telegram channels, merges reports of one event into one story and show
 
 ### Hortay — Telegram channel reader
 
-Open-source native Android app that combines Telegram channels into one chronological feed instead of a chat list and remembers where you left off. Works without a Telegram account (guest mode for public channels), collapses forwarded duplicates, supports folders, word filters, temporary mutes and full Telegram media (polls, quizzes, animated stickers, voice notes, comments). Built in Kotlin, Jetpack Compose, Material 3 and TDLib in 13 languages — zero ads, analytics or tracking.
+Open-source native Android app that combines Telegram channels into one chronological feed instead of a chat list and picks up where you left off. Works without a Telegram account (guest mode for public channels), collapses forwarded duplicates, supports folders, word filters, temporary mutes and full Telegram media (polls, quizzes, animated stickers, voice notes, comments). Built in Kotlin, Jetpack Compose, Material 3 and TDLib in 13 languages — zero ads, analytics or tracking.
 
 - https://github.com/LyoSU/hortay-android
 - https://play.google.com/store/apps/details?id=dev.lyo.hortay
