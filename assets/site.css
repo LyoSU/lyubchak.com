@@ -201,9 +201,10 @@ button.card{width:100%;height:100%}
 .path li:before{content:"";position:absolute;left:2px;top:3.5px;width:8px;height:8px;border-radius:50%;box-sizing:border-box;background:var(--card);border:2px solid var(--ink3);z-index:1}
 .path li:not(:last-child):after{content:"";position:absolute;left:5px;top:13px;bottom:-11px;width:2px;background:var(--line)}
 .path li.now{font-weight:600}
-.role-card .kn{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.role-card .now{display:flex;flex-direction:column;gap:12px}
+.role-card .kn{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:12px}
 @media (max-width:900px){.role-card{grid-row:span 1}}
-.role-card .prev{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2);border-top:1px solid var(--line);padding-top:10px}
+.role-card .prev{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2)}
 .role-card .prev img{width:20px;height:20px;border-radius:6px}
 .path li.now:before{left:1px;top:2.5px;width:10px;height:10px;background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent)}
 
