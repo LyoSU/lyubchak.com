@@ -11,11 +11,11 @@ const QUOTES = [['/images/quotes/uk-1.webp', 253, 39], ['/images/quotes/uk-2.web
 const HEAD = [
   ['<html lang="en">', '<html lang="uk">'],
   ['<title>Yuri Lyubchak — AI Platform Architect</title>', '<title>Юрій Любчак — AI Platform Architect</title>'],
-  [/<meta name="description" content="[^"]*">/, '<meta name="description" content="Юрій Любчак (Yuri Lyubchak) — AI Platform Architect у MODUS X (група ДТЕК). Будує AI-системи для продакшну й розвиває Telegram-продукти на мільйони користувачів: Capka, Живі новини, fStik (800K MAU), QuotLy (80K груп), Hortay.">'],
+  [/<meta name="description" content="[^"]*">/, '<meta name="description" content="Юрій Любчак (Yuri Lyubchak) — AI Platform Architect у MODUS X (група ДТЕК). Проєктує й запускає AI-системи для компаній і розвиває Telegram-продукти на мільйони користувачів: Capka, Живі новини, fStik (800K MAU), QuotLy (80K груп), Hortay.">'],
   ['<link rel="canonical" href="https://lyubchak.com/">', '<link rel="canonical" href="https://lyubchak.com/uk/">'],
   ['<meta property="og:title" content="Yuri Lyubchak — AI Platform Architect">', '<meta property="og:title" content="Юрій Любчак — AI Platform Architect">'],
   ['<meta name="twitter:title" content="Yuri Lyubchak — AI Platform Architect">', '<meta name="twitter:title" content="Юрій Любчак — AI Platform Architect">'],
-  [/(<meta (?:property="og|name="twitter):description" content=")[^"]*"/g, '$1AI Platform Architect. Будую AI-системи для продакшну і розвиваю Telegram-продукти, якими користуються мільйони людей."'],
+  [/(<meta (?:property="og|name="twitter):description" content=")[^"]*"/g, '$1AI Platform Architect. Проєктую й запускаю AI-системи для компаній і розвиваю Telegram-продукти, якими користуються мільйони людей."'],
   [/(<meta (?:property="og|name="twitter):image:alt" content=")[^"]*"/g, '$1Юрій Любчак — AI Platform Architect."'],
   ['<meta property="og:url" content="https://lyubchak.com/">', '<meta property="og:url" content="https://lyubchak.com/uk/">'],
   ['<meta property="og:locale" content="en_US">\n    <meta property="og:locale:alternate" content="uk_UA">', '<meta property="og:locale" content="uk_UA">\n    <meta property="og:locale:alternate" content="en_US">'],

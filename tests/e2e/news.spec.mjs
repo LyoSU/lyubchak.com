@@ -11,7 +11,7 @@ for (const [lang, name] of [['uk', 'Живі новини'], ['en', 'Live News']
     const card = page.locator('[data-sheet="news"]');
     await expect(card.locator('.t')).toHaveText(name);
     await expect(card).toContainText('354');
-    await expect(card).toContainText('94.8%');
+    await expect(card).toContainText(/94[.,]8%/);
     await expect(card).toContainText('@UAliveNews');
     await expect(card).toContainText('@ShortUA');
   });
