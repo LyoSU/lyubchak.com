@@ -19,7 +19,7 @@ AI Platform Architect at **MODUS X (DTEK Group)** (since September 2026). Design
 - GenAI in practice: LLMs, RAG, agents
 - Integration of AI into existing company systems
 - LLMOps: monitoring, cost, quality, security
-- Scaling AI from pilot to production, company-wide
+- Scaling AI from pilot to production
 
 ## Previously — KNESS Group
 

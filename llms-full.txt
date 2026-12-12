@@ -25,7 +25,7 @@ Since September 2026, designs the architecture of a corporate AI platform at **M
 - **GenAI in practice** — LLMs, RAG, embeddings, agents
 - **Integration** — AI inside existing company systems through APIs and middleware
 - **LLMOps** — monitoring, cost control, quality and security standards
-- **Scale** — taking AI solutions from pilot to production, company-wide
+- **Scale** — taking AI solutions from pilot to production
 
 ### Previously — KNESS Group
 

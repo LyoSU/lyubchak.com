@@ -8,14 +8,14 @@
       "type": "resource",
       "description": "Short profile of Yuri Lyubchak, written by Yuri himself: role, projects, contacts.",
       "url": "https://lyubchak.com/llms.txt",
-      "sha256": "4ff7c25f882390bcb126ad69a0045950984ed3852afe80b1769f28588a2ad311"
+      "sha256": "2c836f8e6ca295ae11145d1b8f4181bb4e78cfd39dde44fd8788fba416674525"
     },
     {
       "name": "profile-full",
       "type": "resource",
       "description": "Expanded single-file reference with full bio, projects, stack and contact inlined. Pre-chunked for direct LLM ingestion.",
       "url": "https://lyubchak.com/llms-full.txt",
-      "sha256": "86b35d36a25f4af1314491264ccf859b22c3cacff8e2bc41799c04ef2ee6271f"
+      "sha256": "0a93d12aabdcb4f24b251e996091f0a12b1cd6b5bd768cc9ea62d5227611a334"
     },
     {
       "name": "markdown-page",
